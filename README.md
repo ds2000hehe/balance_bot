@@ -1,4 +1,5 @@
 # Balance Bot
+Notion Page: https://pyrite-plum-c68.notion.site/RL-policy-Controller-40ef29f44fe981c29177ca5824e7b1c5?pvs=143
 
 Two-wheeled self-balancing robot (hoverboard hub motors, ZS-X11H drivers) controlled by a reinforcement learning
 policy trained in Isaac Lab.
